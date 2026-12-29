@@ -1,10 +1,408 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DISHA Expo 2026</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HimStay | Family Homestay Chintpurni</title>
+<link href="https://fonts.googleapis.com/css2?family=Khand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-</body>
+
+<header>
+<a class="brand" href="#home">🏡 HimStay</a>
+<button id="menuToggle" aria-label="Open menu">☰</button>
+<nav id="nav">
+<a href="#home" data-hi="होम">Home</a>
+<a href="#about" data-hi="परिचय">About</a>
+<a href="#rooms" data-hi="कमरे">Rooms</a>
+<a href="#services" data-hi="सेवाएं">Services</a>
+<a href="#culture" data-hi="संस्कृति">Culture & Food</a>
+<a href="#community" data-hi="समुदाय">Community</a>
+<a href="#reviews" data-hi="प्रतिक्रिया">Feedback</a>
+<a href="#contact" data-hi="संपर्क">Contact</a>
+</nav>
+<button id="language">हिंदी</button>
+<button class="sos" data-open="emergency">SOS</button>
+</header>
+
+<main>
+
+<section class="hero" id="home"><div class="hero-copy">
+<span>CHINTPURNI • UNA • HIMACHAL PRADESH</span>
+<h1 data-hi="पहाड़ों में अपना घर">Your Home<br>in the Hills.</h1>
+<p data-hi="चिंतपूर्णी के पास हिमाचली पारिवारिक आतिथ्य, घर का भोजन और शांत वातावरण का अनुभव करें।">
+Experience warm family hospitality, homemade Himachali food and peaceful surroundings near Chintpurni.
+</p>
+<button data-open="booking" data-hi="कमरा बुक करें">Book Your Stay</button>
+<a class="btn" href="#rooms" data-hi="कमरे देखें">Explore Rooms</a>
+<small class="demo-note">Concept homestay website • Illustrative rates</small>
+
+</div>
+
+<div class="hero-art" id="culturalHero">
+
+ <figure class="gaddi-photo">
+  <img src="assets/himstay-entrance.png"
+       alt="Gaddi couple entering a traditional Himachali homestay"
+       onerror="this.hidden=true">
+  <figcaption>Traditional Himachali Hospitality</figcaption>
+ </figure>
+
+ <a class="hp-map"
+    href="https://www.google.com/maps/search/?api=1&query=Chintpurni+Una+Himachal+Pradesh"
+    target="_blank" rel="noopener">
+
+  <strong>Himachal Pradesh</strong>
+
+  <img src="assets/himachal-map.svg"
+       alt="District map of Himachal Pradesh highlighting Una"
+       onerror="this.hidden=true">
+
+  <span>🟠 Chintpurni, Una</span>
+  <small>View on Google Maps</small>
+
+ </a>
+
+</div>
+</section>
+
+<section id="about">
+<h2 data-hi="हमारे परिवार का परिचय">Welcome to Our Family Homestay</h2>
+
+<p data-hi="हिमस्टे चिंतपूर्णी, जिला ऊना के पास एक पारिवारिक होमस्टे की अवधारणा है, जहां यात्रियों को घर जैसा वातावरण और हिमाचली संस्कृति का अनुभव मिलता है।">
+HimStay is a family homestay concept near Chintpurni in District Una. The experience is designed around personal hospitality, comfortable accommodation and traditional Himachali living.
+</p>
+
+<h3 data-hi="आप यहां क्यों आएं?">Why Stay With Us?</h3>
+
+<div class="grid">
+<article>
+<h3 data-hi="धार्मिक पर्यटन">🛕 Spiritual Tourism</h3>
+<p>Explore the renowned Maa Chintpurni Temple.</p>
+</article>
+
+<article>
+<h3 data-hi="घर का भोजन">🍲 Homemade Food</h3>
+<p>Enjoy traditional vegetarian Himachali meals.</p>
+</article>
+
+<article>
+<h3 data-hi="पारिवारिक वातावरण">🏡 Family Environment</h3>
+<p>Experience village life and local hospitality.</p>
+</article>
+</div>
+</section>
+
+<section id="rooms">
+<h2 data-hi="कमरे और किराया">Rooms & Tariff</h2>
+<p>Illustrative nightly rates for this homestay concept.</p>
+
+<div class="grid">
+<article class="room-card">
+<div class="room-symbol">🛏️</div>
+<h3>Standard Room</h3>
+<strong class="price">₹900/night</strong>
+<p>2 guests • Double bed • Wi-Fi</p>
+<button data-book="standard">Select Room</button>
+</article>
+
+<article class="room-card">
+<div class="room-symbol">🏡</div>
+<h3>Deluxe Room</h3>
+<strong class="price">₹1,400/night</strong>
+<p>2 guests • Private bathroom • Wi-Fi</p>
+<button data-book="deluxe">Select Room</button>
+</article>
+
+<article class="room-card">
+<div class="room-symbol">🛋️</div>
+<h3>Family Room</h3>
+<strong class="price">₹2,000/night</strong>
+<p>4 guests • Family accommodation</p>
+<button data-book="family">Select Room</button>
+</article>
+</div>
+
+</section>
+
+<section id="services">
+
+<h2 data-hi="होमस्टे सेवाएं">Homestay Services</h2>
+
+<div class="grid">
+
+<button class="tile" data-open="food">
+🍲<h3>Himachali Food</h3>
+Homemade vegetarian meals
+</button>
+
+
+<button class="tile" id="nearbyTemples">
+🛕<h3 data-hi="नजदीकी मंदिर">Nearby Temples</h3>
+Explore pilgrimage destinations
+</button>
+
+<button class="tile" data-open="tours">
+🛕<h3>Local Tours</h3>
+Temple and village experiences
+</button>
+
+<button class="tile" data-open="compare">
+⚖️<h3>Compare Prices</h3>
+Compare rooms and food costs
+</button>
+
+<button class="tile" data-open="hotels">
+🏨<h3>Local Hotels</h3>
+Find nearby accommodation
+</button>
+
+<button class="tile" data-open="map">
+📍<h3>Location Map</h3>
+Explore Chintpurni
+</button>
+
+<button class="tile" data-open="transport">
+🚌<h3>Transportation</h3>
+Bus and travel options
+</button>
+
+<button class="tile" data-open="emergency">
+🛡️<h3>Emergency Help</h3>
+Hospital and police assistance
+</button>
+
+<button class="tile" data-open="booking">
+📅<h3>Booking Planner</h3>
+Calculate your stay expenses
+</button>
+
+</div>
+</section>
+
+
+<section id="culture">
+<span class="section-label">TASTE OF HIMACHAL</span>
+<h2 data-hi="हिमाचली भोजन और संस्कृति">Himachali Food & Culture</h2>
+<p>Discover the traditional flavours, hospitality and customs of Himachal Pradesh.</p>
+
+<div class="grid">
+<button class="tile" data-knowledge="dham">
+🍛<h3>Himachali Dham</h3>
+Traditional festive meal
+</button>
+
+<button class="tile" data-knowledge="siddu">
+🥟<h3>Siddu</h3>
+Traditional steamed bread
+</button>
+
+<button class="tile" data-knowledge="madra">
+🥘<h3>Madra</h3>
+Traditional yoghurt-based dish
+</button>
+
+<button class="tile" data-knowledge="babru">
+🍽️<h3>Babru</h3>
+Traditional Himachali bread
+</button>
+
+<button class="tile" data-knowledge="nati">
+💃<h3>Himachali Nati</h3>
+Traditional folk dance
+</button>
+
+<button class="tile" data-knowledge="craft">
+🧶<h3>Local Handicrafts</h3>
+Traditional artisans
+</button>
+</div>
+</section>
+
+<section id="community">
+<span class="section-label">LIVE LOCAL</span>
+<h2 data-hi="हमारा स्थानीय समुदाय">Local Community</h2>
+<p>Connect with Himachali traditions and support rural families.</p>
+
+<div class="grid">
+<button class="tile" data-knowledge="village">
+🌿<h3>Village Experience</h3>
+Explore local life
+</button>
+
+<button class="tile" data-knowledge="farm">
+🌾<h3>Local Agriculture</h3>
+Discover rural traditions
+</button>
+
+<button class="tile" data-knowledge="craft">
+🧵<h3>Support Artisans</h3>
+Explore handmade products
+</button>
+
+<button class="tile" id="communityButton">
+💬<h3>Traveller Corner</h3>
+Share travel suggestions
+</button>
+</div>
+</section>
+
+<section id="reviews">
+<h2 data-hi="ईमानदार प्रतिक्रिया">Honest Feedback</h2>
+<p>Your honest experience helps identify improvements.</p>
+
+<form id="reviewForm">
+
+<label>Overall Experience</label>
+
+<div id="ratingStars" class="rating-stars">
+<button type="button" data-rating="1" aria-label="1 star">★</button>
+<button type="button" data-rating="2" aria-label="2 stars">★</button>
+<button type="button" data-rating="3" aria-label="3 stars">★</button>
+<button type="button" data-rating="4" aria-label="4 stars">★</button>
+<button type="button" data-rating="5" aria-label="5 stars">★</button>
+</div>
+
+<p id="ratingText">Select your rating.</p>
+
+<label>Feedback Category</label>
+<select id="reviewCategory">
+<option>Room & Cleanliness</option>
+<option>Food Quality</option>
+<option>Hospitality</option>
+<option>Pricing</option>
+<option>Safety</option>
+<option>Other</option>
+</select>
+
+<label>What did you like?</label>
+<textarea id="reviewPositive" maxlength="1000"
+placeholder="Positive experience"></textarea>
+
+<label>What should we improve?</label>
+<textarea id="reviewNegative" maxlength="1000"
+placeholder="Complaints or suggestions"></textarea>
+
+<button type="submit">Save Honest Feedback</button>
+<p id="reviewStatus"></p>
+<small>Feedback is downloaded privately. It is not published as a public review.</small>
+</form>
+</section>
+
+
+<section id="smartTravel">
+
+<span class="section-label">SMART JOURNEY</span>
+<h2>Smart Travel Tools</h2>
+
+<div class="grid">
+
+<button class="tile" id="liveWeather">
+🌤️<h3>Live Weather</h3>
+Chintpurni weather forecast
+</button>
+
+<button class="tile" id="liveRoute">
+🧭<h3>How to Reach</h3>
+Plan your journey
+</button>
+
+<button class="tile" id="stayPlanner">
+💰<h3>Smart Stay Planner</h3>
+Estimate your complete budget
+</button>
+
+<button class="tile" id="tripChecklist">
+🎒<h3>Travel Checklist</h3>
+Prepare for your trip
+</button>
+
+</div>
+</section>
+
+<section id="contact">
+
+<h2 data-hi="संपर्क और बुकिंग">Contact & Booking</h2>
+
+<p>📍 Near Maa Chintpurni Temple, District Una, Himachal Pradesh.</p>
+
+<div class="contact-actions">
+<button data-open="phone">📞 Call Host</button>
+<button data-open="whatsapp">💬 WhatsApp</button>
+<button id="emailContact">✉ Email</button>
+<button data-open="map">📍 Find Location</button>
+</div>
+
+<form id="bookingForm">
+<label>Guest Name</label>
+<input id="guestName" required placeholder="Your name">
+
+<label>Phone Number</label>
+<input id="guestPhone" type="tel" required pattern="[0-9]{10}" placeholder="10-digit mobile number">
+
+<label>Check-in Date</label>
+<input id="checkin" type="date" required>
+
+<label>Check-out Date</label>
+<input id="checkout" type="date" required>
+
+<label>Room Type</label>
+<select id="roomType">
+<option value="standard">Standard Room — ₹900</option>
+<option value="deluxe">Deluxe Room — ₹1400</option>
+<option value="family">Family Room — ₹2000</option>
+</select>
+
+<label>Number of Guests</label>
+<input id="guests" type="number" min="1" max="4" value="2" required>
+
+<button type="submit">Create Booking Request</button>
+<p id="bookingStatus">Booking requests are prepared locally. No confirmed reservation is made.</p>
+
+</form>
+</section>
+
+</main>
+
+<footer>
+<div>
+<h2>🏡 HimStay</h2>
+<p>Feel Himachal, Live Local.</p>
+<p>Chintpurni, District Una</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<a href="#about">About Family</a>
+<a href="#rooms">Rooms & Prices</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</div>
+<div>
+<h3>Developed By</h3>
+<p>Team GC Dhaliara</p>
+<p>DISHA Expo 2026</p>
+<p>AI Tool: ChatGPT</p>
+</div>
+<div class="copyright">
+© 2026 HimStay
+<a href="#home">↑ Back to top</a>
+</div>
+</footer>
+
+<button id="botButton" data-open="bot" aria-label="Travel assistant">
+🤖
+</button>
+
+<dialog id="modal">
+<div class="modal-head">
+<h2 id="modalTitle"></h2>
+<button id="closeModal" aria-label="Close">✕</button>
+</div>
+<div id="modalBody"></div>
+</dialog>
+
+<script src="script.js"></script>
+<script src="upgrade.js"></script>
+<script src="travel.js"></script><script src="temples.js"></script></body>
 </html>
