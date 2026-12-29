@@ -642,3 +642,64 @@ header .sos{
   height:140px;
  }
 }
+
+.brand{
+ display:inline-flex;
+ align-items:center;
+ gap:8px;
+}
+
+.himstay-logo{
+ display:inline-block;
+ position:relative;
+ width:43px;
+ height:43px;
+ flex-shrink:0;
+ background:#225746;
+ overflow:hidden;
+ border-radius:13px;
+}
+
+.logo-sun{
+ position:absolute;
+ top:7px;
+ right:7px;
+ width:10px;
+ height:10px;
+ border-radius:50%;
+ background:#f4a34d;
+}
+
+.logo-mountains{
+ position:absolute;
+ inset:8px 4px 9px;
+ background:#92bfa3;
+ clip-path:polygon(0 100%,32% 5%,59% 65%,76% 30%,100% 100%);
+}
+
+.logo-house{
+ position:absolute;
+ bottom:7px;
+ left:11px;
+ width:22px;
+ height:20px;
+ background:#f4faf6;
+ clip-path:polygon(50% 0,100% 45%,92% 45%,92% 100%,8% 100%,8% 45%,0 45%);
+}
+
+.logo-house::after{
+ content:"";
+ position:absolute;
+ bottom:0;
+ left:9px;
+ width:5px;
+ height:8px;
+ background:#225746;
+}
+
+@media(max-width:450px){
+ .himstay-logo{
+  width:39px;
+  height:39px;
+ }
+}
