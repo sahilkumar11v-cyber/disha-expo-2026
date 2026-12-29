@@ -1,78 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Deployment Test</title>
-<style>
-* { box-sizing: border-box; }
-body {
-    margin: 0;
-    min-height: 100vh;
-    display: grid;
-    place-items: center;
-    background: linear-gradient(120deg,#EAF8F4,#D6F0E7);
-    color: #123C40;
-    font-family: system-ui, sans-serif;
-}
-.card {
-    width: min(90%,420px);
-    padding: 32px;
-    background: white;
-    border-radius: 24px;
-    text-align: center;
-    box-shadow: 0 12px 40px #123c4015;
-}
-h1 { color: #BF5000; }
-#count {
-    font-size: 64px;
-    font-weight: bold;
-    margin: 20px;
-}
-button {
-    background: #BF5000;
-    color: white;
-    border: 0;
-    padding: 14px 24px;
-    border-radius: 30px;
-    font-size: 16px;
-    cursor: pointer;
-    margin: 5px;
-}
-.reset {
-    background: #EAF8F4;
-    color: #123C40;
-    border: 1px solid #123C40;
-}
-small { color: #607D7D; }
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DISHA Expo 2026</title>
 </head>
 <body>
-<main class="card">
-    <small>DISHA EXPO 2026</small>
-    <h1>Deployment Test</h1>
-    <p>Interactive functionality check</p>
-    <div id="count" aria-live="polite">0</div>
-    <button id="add">+ Add</button>
-    <button id="reset" class="reset">Reset</button>
-    <p><small id="status">Ready for testing</small></p>
-</main>
-<script>
-let count = 0;
-const display = document.getElementById('count');
-const status = document.getElementById('status');
-
-document.getElementById('add').onclick = () => {
-    count++;
-    display.textContent = count;
-    status.textContent = 'Counter updated successfully';
-};
-
-document.getElementById('reset').onclick = () => {
-    count = 0;
-    display.textContent = count;
-    status.textContent = 'Counter reset successfully';
-};
-</script>
 </body>
 </html>
